@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liturgia Familiar – Corona de Adviento 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@700;800&family=EB+Garamond:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════
+   VARIABLES & RESET
+═══════════════════════════════════════════ */
+:root {
+  --verde: #2d6a2d;
+  --verde-claro: #3a8a3a;
+  --rojo: #8b1a1a;
+  --oro: #c8960c;
+  --bg: #faf8f4;
+  --bg-panel: #ffffff;
+  --texto: #1a1a1a;
+  --texto-suave: #444;
+  --borde: #d4c9b0;
+  --highlight: #fff9c4;
+  --sombra: rgba(0,0,0,0.08);
+
+  --fuente-base: clamp(20px, 2.2vw, 22px);
+  --fuente-titulo: clamp(28px, 5vw, 60px);
+  --fuente-subtitulo: clamp(13px, 1.6vw, 18px);
+  --fuente-rol: clamp(19px, 1.8vw, 20px);
+  --fuente-texto: clamp(20px, 1.9vw, 21px);
+}
+[data-theme="dark"] {
+  --bg: #0f1a0f;
+  --bg-panel: #182018;
+  --texto: #e8e0d0;
+  --texto-suave: #aaa;
+  --borde: #2a3a2a;
+  --highlight: #2a2a00;
+  --sombra: rgba(0,0,0,0.3);
+  --verde: #5aaa5a;
+  --verde-claro: #6abb6a;
+  --oro: #d4a832;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: var(--fuente-base); }
+
+body {
+  font-family: 'EB Garamond', 'Garamond', 'Times New Roman', serif;
+  background: var(--bg);
+  color: var(--texto);
+  line-height: 1.65;
+  transition: background 0.3s, color 0.3s;
+  min-height: 100vh;
+}
+
+/* ═══════════════════════════════════════════
+   BARRA SUPERIOR
+═══════════════════════════════════════════ */
+#topbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: var(--verde);
+  color: #fff;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 1rem;
+  height: clamp(38px, 5vw, 50px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+#topbar .marca {
+  font-family: 'Jost', sans-serif;
+  font-size: clamp(11px, 1.4vw, 15px);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  opacity: 0.95;
+  text-transform: uppercase;
+}
+#topbar .controles {
+  display: flex; gap: 0.5rem; align-items: center;
+}
+.btn {
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.2rem 0.5rem;
+  font-size: clamp(11px, 1.2vw, 13px);
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+.btn:hover { background: rgba(255,255,255,0.28); }
+.btn.activo { background: rgba(255,255,255,0.35); font-weight: bold; }
+
+/* ═══════════════════════════════════════════
+   NAV DE DOMINGOS
+═══════════════════════════════════════════ */
+#nav-domingos {
+  position: fixed; top: clamp(44px,6vw,64px); left: 0; right: 0; z-index: 99;
+  background: var(--bg-panel);
+  border-bottom: 2px solid var(--verde);
+  display: flex; justify-content: center; gap: 0;
+  overflow-x: auto;
+  transition: background 0.3s;
+}
+.tab-domingo {
+  flex: 1; min-width: 80px; max-width: 200px;
+  padding: 0.3rem 0.4rem;
+  text-align: center;
+  font-family: 'Jost', sans-serif;
+  font-size: clamp(10px, 1.2vw, 14px);
+  font-weight: 700;
+  color: var(--verde);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.2s, background 0.2s;
+  user-select: none;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.tab-domingo:hover { background: rgba(45,106,45,0.07); }
+.tab-domingo.activo {
+  border-bottom-color: var(--verde);
+  background: rgba(45,106,45,0.1);
+}
+/* Velas decorativas en tabs */
+.tab-domingo .velitas { display: flex; justify-content: center; gap: 3px; margin-top: 3px; }
+.vela-svg { width: clamp(8px,1.2vw,13px); height: clamp(13px,1.8vw,21px); display: inline-block; }
+
+/* ═══════════════════════════════════════════
+   CONTENIDO PRINCIPAL
+═══════════════════════════════════════════ */
+#main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: clamp(90px,12vw,115px) 1.2rem 3rem;
+}
+
+/* ═══════════════════════════════════════════
+   CABECERA DEL DOMINGO — estilo FORMATO.jpg
+═══════════════════════════════════════════ */
+.domingo-header {
+  display: flex; align-items: center; gap: 1rem;
+  margin-top: 2.2rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 3px solid var(--verde);
+}
+.domingo-titulo {
+  font-family: 'Jost', 'Century Gothic', 'Futura', sans-serif;
+  font-size: var(--fuente-titulo);
+  font-weight: 800;
+  color: var(--verde);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  flex: 1;
+}
+.icono-vela {
+  display: flex; gap: 4px; align-items: flex-end;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+  flex-shrink: 0;
+}
+.icono-vela svg { width: clamp(22px,3.5vw,44px); height: clamp(38px,6vw,76px); }
+
+/* ═══════════════════════════════════════════
+   BLOQUES DE CONTENIDO
+═══════════════════════════════════════════ */
+.bloque { margin-bottom: 1.1rem; }
+
+/* INDICACIONES */
+.bloque-indicaciones {
+  background: rgba(45,106,45,0.06);
+  border-left: 4px solid var(--verde);
+  border-radius: 0 8px 8px 0;
+  padding: 0.8rem 1rem;
+}
+.etiqueta-indicaciones {
+  font-family: 'EB Garamond', serif;
+  font-size: var(--fuente-rol);
+  font-weight: 700;
+  color: var(--verde);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.4rem;
+}
+.indicaciones-texto {
+  font-size: var(--fuente-texto);
+  color: var(--texto-suave);
+  font-style: italic;
+}
+
+/* LÍNEAS DE GUIÓN */
+.linea-guion {
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.3rem 0.5rem;
+  border-radius: 6px;
+  transition: background 0.15s;
+  cursor: default;
+}
+.linea-guion.resaltada { background: var(--highlight); }
+.linea-guion .rol {
+  font-family: 'EB Garamond', serif;
+  font-size: var(--fuente-rol);
+  font-weight: 700;
+  color: var(--verde);
+  min-width: 6.5rem;
+  flex-shrink: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding-top: 0.05em;
+}
+.linea-guion .contenido {
+  font-size: var(--fuente-texto);
+  flex: 1;
+}
+
+/* ORACIÓN — centrada, como en FORMATO.jpg */
+.bloque-oracion {
+  text-align: center;
+  padding: 0.8rem 1.5rem;
+  margin: 0.6rem auto;
+  max-width: 700px;
+}
+.bloque-oracion .titulo-oracion {
+  font-family: 'EB Garamond', serif;
+  font-size: var(--fuente-rol);
+  font-weight: 700;
+  color: var(--verde);
+  margin-bottom: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.bloque-oracion .linea-oracion {
+  font-size: var(--fuente-texto);
+  line-height: 1.8;
+  display: block;
+  padding: 0.08rem 0;
+  border-radius: 4px;
+  transition: background 0.15s;
+}
+.bloque-oracion .linea-oracion.resaltada { background: var(--highlight); }
+
+/* CANTO */
+.bloque-canto {
+  background: rgba(200,150,12,0.06);
+  border-left: 4px solid var(--oro);
+  border-radius: 0 8px 8px 0;
+  padding: 0.8rem 1rem;
+  margin: 0.5rem 0;
+}
+.titulo-canto {
+  font-family: 'EB Garamond', serif;
+  font-size: var(--fuente-rol);
+  font-weight: 700;
+  color: var(--oro);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.linea-canto {
+  font-size: var(--fuente-texto);
+  line-height: 1.75;
+  display: block;
+  border-radius: 4px;
+  padding: 0.06rem 0.3rem;
+  transition: background 0.15s;
+}
+.linea-canto.resaltada { background: var(--highlight); }
+.numero-estrofa {
+  font-weight: bold;
+  color: var(--verde);
+  font-size: 0.9em;
+  margin-top: 0.6rem;
+  display: block;
+}
+
+/* PETICIONES */
+.bloque-peticiones { padding: 0.3rem 0; }
+.peticion-item { margin-bottom: 0.8rem; }
+.peticion-texto {
+  font-size: var(--fuente-texto);
+  display: block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  transition: background 0.15s;
+}
+.peticion-texto.resaltada { background: var(--highlight); }
+.peticion-respuesta {
+  font-weight: bold;
+  color: var(--verde);
+  font-size: var(--fuente-rol);
+  display: block;
+  margin-top: 0.2rem;
+  padding-left: 0.5rem;
+}
+
+/* SEPARADOR entre domingos */
+.separador { display: none; }
+
+/* ═══════════════════════════════════════════
+   CONTROLES DIRECTOR
+═══════════════════════════════════════════ */
+#panel-director {
+  display: none;
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 200;
+  padding: 0.3rem 0.5rem env(safe-area-inset-bottom, 0.3rem);
+  background: transparent;
+  pointer-events: none;
+}
+#panel-director.visible { display: block; }
+#panel-director .director-inner {
+  max-width: 480px;
+  margin: 0 auto;
+  pointer-events: auto;
+}
+#panel-director h3,
+#estado-sync { display: none; }
+.btns-director-row {
+  display: flex;
+  gap: 0.4rem;
+}
+.btn-director {
+  flex: 1;
+  background: var(--verde);
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.5rem 0;
+  font-size: clamp(22px, 3vw, 26px);
+  line-height: 1;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  transition: background 0.15s, transform 0.1s;
+  text-align: center;
+}
+.btn-director:hover { background: var(--verde-claro); }
+.btn-director:active { transform: scale(0.96); }
+
+/* ═══════════════════════════════════════════
+   INDICADOR DE LÍNEA ACTIVA (participantes)
+═══════════════════════════════════════════ */
+.scroll-anchor { scroll-margin-top: 160px; }
+
+/* Espacio inferior cuando director activo */
+body.director-visible #main { padding-bottom: 70px; }
+
+/* ═══════════════════════════════════════════
+   TV / LANDSCAPE OVERRIDES
+═══════════════════════════════════════════ */
+@media (min-width: 1200px) and (orientation: landscape) {
+  :root {
+    --fuente-base: 24px;
+    --fuente-titulo: 72px;
+    --fuente-texto: 26px;
+    --fuente-rol: 22px;
+  }
+  #main { max-width: 1100px; }
+}
+
+/* ═══════════════════════════════════════════
+   MOBILE PORTRAIT
+═══════════════════════════════════════════ */
+@media (max-width: 600px) {
+  .linea-guion { flex-direction: column; gap: 0.1rem; }
+  .linea-guion .rol { min-width: unset; }
+  .domingo-titulo { font-size: clamp(28px, 8vw, 40px); }
+  /* panel director es full-width bottom */
+}
+</style>
+</head>
+<body data-theme="light">
+
+<!-- ═══ BARRA SUPERIOR ═══ -->
+<div id="topbar">
+  <div class="marca">🕯️ Corona de Adviento 2026</div>
+  <div class="controles">
+    <button class="btn" id="btn-menos" onclick="cambiarFuente(-1)" title="Reducir texto">A−</button>
+    <button class="btn" id="btn-mas" onclick="cambiarFuente(1)" title="Agrandar texto">A+</button>
+    <button class="btn" id="btn-tema" onclick="toggleTema()" title="Modo oscuro/claro">🌙 Oscuro</button>
+    <button class="btn" id="btn-director" onclick="toggleDirector()" title="Modo director">🎙️ Director</button>
+  </div>
+</div>
+
+<!-- ═══ NAV DE DOMINGOS ═══ -->
+<nav id="nav-domingos">
+  <div class="tab-domingo activo" data-domingo="1" onclick="irDomingo(1)">
+    <div>1er Domingo</div>
+    <div class="velitas">
+      <svg class="vela-svg" viewBox="0 0 10 22" xmlns="http://www.w3.org/2000/svg"><ellipse cx="5" cy="4" rx="2.5" ry="3.5" fill="#f59e0b" opacity="0.9"/><rect x="2.5" y="6" width="5" height="13" rx="1" fill="#2d6a2d"/><rect x="3" y="17" width="4" height="2" rx="0.5" fill="#1e4a1e"/></svg>
+    </div>
+  </div>
+  <div class="tab-domingo" data-domingo="2" onclick="irDomingo(2)">
+    <div>2do Domingo</div>
+    <div class="velitas">
+      <svg class="vela-svg" viewBox="0 0 10 22" xmlns="http://www.w3.org/2000/svg"><ellipse cx="5" cy="4" rx="2.5" ry="3.5" fill="#f59e0b" opacity="0.9"/><rect x="2.5" y="6" width="5" height="13" rx="1" fill="#2d6a2d"/><rect x="3" y="17" width="4" height="2" rx="0.5" fill="#1e4a1e"/></svg>
+      <svg class="vela-svg" viewBox="0 0 10 22" xmlns="http://www.w3.org/2000/svg"><ellipse cx="5" cy="4" rx="2.5" ry="3.5" fill="#f59e0b" opacity="0.9"/><rect x="2.5" y="6" width="5" height="13" rx="1" fill="#2d6a2d"/><rect x="3" y="17" width="4" height="2" rx="0.5" fill="#1e4a1e"/></svg>
+    </div>
+  </div>
+  <div class="tab-domingo" data-domingo="3" onclick="irDomingo(3)">
+    <div>3er Domingo</div>
+    <div class="velitas">
+      <svg class="vela-svg" viewBox="0 0 10 22" xmlns="http://www.w3.org/2000/svg"><ellipse cx="5" cy="4" rx="2.5" ry="3.5" fill="#f59e0b" opacity="0.9"/><rect x="2.5" y="6" width="5" height="13" rx="1" fill="#2d6a2d"/><rect x="3" y="17" width="4" height="2" rx="0.5" fill="#1e4a1e"/></svg>
+      <svg class="vela-svg" viewBox="0 0 10 22" xmlns="http://www.w3.org/2000/svg"><ellipse cx="5" cy="4" rx="2.5" ry="3.5" fill="#f59e0b" opacity="0.9"/><rect x="2.5" y="6" width="5" height="13" rx="1" fill="#2d6a2d"/><rect x="3" y="17" width="4" height="2" rx="0.5" fill="#1e4a1e"/></svg>
+      <svg class="vela-svg" viewBox="0 0 10 22" xmlns="http://www.w3.org/2000/svg"><ellipse cx="5" cy="4" rx="2.5" ry="3.5" fill="#f59e0b" opacity="0.9"/><rect x="2.5" y="6" width="5" height="13" rx="1" fill="#c084fc"/><rect x="3" y="17" width="4" height="2" rx="0.5" fill="#86198f"/></svg>
+    </div>
+  </div>
+  <div class="tab-domingo" data-domingo="4" onclick="irDomingo(4)">
+    <div>4to Domingo</div>
+    <div class="velitas">
+      <svg class="vela-svg" viewBox="0 0 10 22" xmlns="http://www.w3.org/2000/svg"><ellipse cx="5" cy="4" rx="2.5" ry="3.5" fill="#f59e0b" opacity="0.9"/><rect x="2.5" y="6" width="5" height="13" rx="1" fill="#2d6a2d"/><rect x="3" y="17" width="4" height="2" rx="0.5" fill="#1e4a1e"/></svg>
+      <svg class="vela-svg" viewBox="0 0 10 22" xmlns="http://www.w3.org/2000/svg"><ellipse cx="5" cy="4" rx="2.5" ry="3.5" fill="#f59e0b" opacity="0.9"/><rect x="2.5" y="6" width="5" height="13" rx="1" fill="#2d6a2d"/><rect x="3" y="17" width="4" height="2" rx="0.5" fill="#1e4a1e"/></svg>
+      <svg class="vela-svg" viewBox="0 0 10 22" xmlns="http://www.w3.org/2000/svg"><ellipse cx="5" cy="4" rx="2.5" ry="3.5" fill="#f59e0b" opacity="0.9"/><rect x="2.5" y="6" width="5" height="13" rx="1" fill="#c084fc"/><rect x="3" y="17" width="4" height="2" rx="0.5" fill="#86198f"/></svg>
+      <svg class="vela-svg" viewBox="0 0 10 22" xmlns="http://www.w3.org/2000/svg"><ellipse cx="5" cy="4" rx="2.5" ry="3.5" fill="#f59e0b" opacity="0.9"/><rect x="2.5" y="6" width="5" height="13" rx="1" fill="#2d6a2d"/><rect x="3" y="17" width="4" height="2" rx="0.5" fill="#1e4a1e"/></svg>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══ CONTENIDO PRINCIPAL ═══ -->
+<main id="main">
+
+  <!-- ════════════════════════════════════
+       PRIMER DOMINGO
+  ════════════════════════════════════ -->
+  <section id="domingo-1" class="domingo-seccion">
+
+    <div class="domingo-header">
+      <div class="domingo-titulo">Primer Domingo<br>de Adviento</div>
+      <div class="icono-vela" data-velas="verde"></div>
+    </div>
+
+    <div class="bloque bloque-indicaciones">
+      <div class="etiqueta-indicaciones">Indicaciones</div>
+      <div class="indicaciones-texto">La corona sin ninguna vela encendida. Crear un ambiente recogido, con poca luz. Es recomendable colocar una imagen de la Virgen al lado de la corona, con un cirio a sus pies. De este cirio se puede tomar la llama para encender la primera vela de la corona.</div>
+    </div>
+
+    <div class="bloque" id="g1_1">
+      <div class="linea-guion" data-id="g1_1"><span class="rol">Todos:</span><span class="contenido">En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.</span></div>
+    </div>
+    <div class="bloque">
+      <div class="linea-guion" data-id="g1_2"><span class="rol">Monitor:</span><span class="contenido">Nuestro auxilio es el nombre del Señor.</span></div>
+      <div class="linea-guion" data-id="g1_3"><span class="rol">Todos:</span><span class="contenido">Que hizo el cielo la tierra.</span></div>
+      <div class="linea-guion" data-id="g1_4"><span class="rol">Monitor:</span><span class="contenido">Comenzamos un nuevo año litúrgico con el tiempo de Adviento, tiempo de preparación y espera. Encender, semana tras semana, los cuatro cirios de esta corona debe ser un reflejo de nuestra gradual preparación para recibir al Señor Jesús en la Navidad. Las luces de las velas nos recuerdan que Él es la Luz del mundo que ha venido a disipar las tinieblas. El color verde de la corona simboliza la vida y la esperanza que Él nos ha venido a traer.</span></div>
+      <div class="linea-guion" data-id="g1_5"><span class="rol">Lector:</span><span class="contenido">Lectura tomada del libro del profeta Isaías: «Levántate, brilla, Jerusalén; que llega tu luz y la gloria del Señor amanece sobre ti. Pues mira como la oscuridad cubre la tierra, y espesa nube a los pueblos, más sobre ti amanece el Señor y su gloria sobre ti aparece».</span></div>
+      <div class="linea-guion" data-id="g1_6"><span class="rol">Monitor:</span><span class="contenido">Quien dirige la oración, con las manos juntas, dice: Nos recogemos unos instantes en silencio, e inclinando nuestras cabezas, vamos a pedir que el Señor bendiga esta corona de Adviento.</span></div>
+    </div>
+
+    <div class="bloque bloque-oracion">
+      <div class="titulo-oracion">Oremos</div>
+      <span class="linea-oracion" data-id="o1_1">La tierra, Señor, se alegra en estos días,</span>
+      <span class="linea-oracion" data-id="o1_2">y tu Iglesia desborda de gozo</span>
+      <span class="linea-oracion" data-id="o1_3">ante tu Hijo, el Señor Jesús,</span>
+      <span class="linea-oracion" data-id="o1_4">que se avecina como luz esplendorosa,</span>
+      <span class="linea-oracion" data-id="o1_5">para iluminar a los que yacemos en las tinieblas,</span>
+      <span class="linea-oracion" data-id="o1_6">de la ignorancia, del dolor y del pecado.</span>
+      <span class="linea-oracion" data-id="o1_7">Lleno de esperanza en su venida,</span>
+      <span class="linea-oracion" data-id="o1_8">tu pueblo ha preparado esta corona</span>
+      <span class="linea-oracion" data-id="o1_9">con ramos del bosque y la ha adornado con luces.</span>
+      <span class="linea-oracion" data-id="o1_10">Ahora, pues, que vamos a empezar</span>
+      <span class="linea-oracion" data-id="o1_11">el tiempo de preparación</span>
+      <span class="linea-oracion" data-id="o1_12">para la venida de tu Hijo,</span>
+      <span class="linea-oracion" data-id="o1_13">te pedimos, Señor,</span>
+      <span class="linea-oracion" data-id="o1_14">que, mientras se acrecienta cada día</span>
+      <span class="linea-oracion" data-id="o1_15">el esplendor de esta corona, con nuevas luces,</span>
+      <span class="linea-oracion" data-id="o1_16">a nosotros nos ilumines</span>
+      <span class="linea-oracion" data-id="o1_17">con el esplendor de Aquel que,</span>
+      <span class="linea-oracion" data-id="o1_18">por ser la Luz del mundo,</span>
+      <span class="linea-oracion" data-id="o1_19">iluminará todas las oscuridades.</span>
+      <span class="linea-oracion" data-id="o1_20">Te lo pedimos por Él mismo</span>
+      <span class="linea-oracion" data-id="o1_21">que vive y reina por los siglos de los siglos.</span>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g1_7"><span class="rol">Todos:</span><span class="contenido">Amén.</span></div>
+      <div class="linea-guion" data-id="g1_8"><span class="rol">Monitor:</span><span class="contenido">Vamos a encender ahora la primera vela de nuestra corona mientras cantamos la primera estrofa de:</span></div>
+    </div>
+
+    <div class="bloque bloque-canto">
+      <div class="titulo-canto">🎵 Hoy se Enciende una Llama <em style="font-weight:normal;font-size:0.85em">(u otro canto apropiado)</em></div>
+      <span class="linea-canto" data-id="c1_1">Hoy se enciende una llama</span>
+      <span class="linea-canto" data-id="c1_2">en la corona de Adviento</span>
+      <span class="linea-canto" data-id="c1_3">que arda nuestra esperanza</span>
+      <span class="linea-canto" data-id="c1_4">en el corazón despierto</span>
+      <span class="linea-canto" data-id="c1_5">Y al calor de la Madre</span>
+      <span class="linea-canto" data-id="c1_6">caminemos este tiempo</span>
+      <span class="numero-estrofa">— Estrofa 1 —</span>
+      <span class="linea-canto" data-id="c1_7">Un primer lucero se enciende</span>
+      <span class="linea-canto" data-id="c1_8">anunciando al Rey que viene</span>
+      <span class="linea-canto" data-id="c1_9">preparad corazones</span>
+      <span class="linea-canto" data-id="c1_10">allánense los senderos</span>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g1_9"><span class="rol">Todos:</span><span class="contenido">En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.</span></div>
+    </div>
+
+  </section>
+
+  <!-- ════════════════════════════════════
+       SEGUNDO DOMINGO
+  ════════════════════════════════════ -->
+  <section id="domingo-2" class="domingo-seccion" style="display:none">
+
+    <div class="domingo-header">
+      <div class="domingo-titulo">Segundo Domingo<br>de Adviento</div>
+      <div class="icono-vela" data-velas="verde,verde"></div>
+    </div>
+
+    <div class="bloque bloque-indicaciones">
+      <div class="etiqueta-indicaciones">Indicaciones</div>
+      <div class="indicaciones-texto">La corona al iniciar la oración debe estar encendida la primera vela. Crear un ambiente recogido, con poca luz. Es recomendable colocar una imagen de la Virgen al lado de la corona, con un cirio a sus pies. De este cirio se puede tomar la llama para encender la segunda vela de la corona.</div>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g2_1"><span class="rol">Todos:</span><span class="contenido">En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.</span></div>
+      <div class="linea-guion" data-id="g2_2"><span class="rol">Monitor:</span><span class="contenido">Vamos a encender la segunda vela de nuestra corona. El Señor está cada vez más cerca de nosotros. Hagamos un momento de silencio para recibirlo en nuestros corazones. Prepararnos dignamente para elevar nuestra oración al Señor.</span></div>
+      <div class="linea-guion" data-id="g2_3"><span class="rol">Lector:</span><span class="contenido">Lectura tomada del Evangelio según San Lucas: «En el año quince del imperio de Tiberio César, siendo Poncio Pilato procurador de Judea, y Herodes tetrarca de Galilea; en el pontificado de Anás y Caifás, fue dirigida la palabra de Dios a Juan, hijo de Zacarías, en el desierto. Y se fue por toda la región del Jordán proclamando un bautismo de conversión para perdón de los pecados, como está escrito en el libro de los oráculos del profeta Isaías: Voz que clama en el desierto: Preparad el camino del Señor, enderezad sus sendas; todo barranco será rellenado, todo monte y colina será rebajado, lo torcido será recto y las asperezas serán caminos llanos. Y todos verán la salvación de Dios».</span></div>
+      <div class="linea-guion" data-id="g2_4"><span class="rol">Monitor:</span><span class="contenido">Debemos preparar el camino del Señor y esto nos exige estar preparados interiormente para la venida del Señor Jesús, para ir recibiendo con un corazón reconciliado, cada vez más convertido y transformado, capaces de amar y entregarse a los demás. Hagamos un compromiso concreto para esta semana que nos ayude a disponernos cada vez mejor para su venida.</span></div>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g2_5"><span class="rol">Monitor:</span><span class="contenido">Mientras encendemos la segunda vela de nuestra corona cantemos:</span></div>
+    </div>
+
+    <div class="bloque bloque-canto">
+      <div class="titulo-canto">🎵 Hoy se Enciende una Llama <em style="font-weight:normal;font-size:0.85em">(u otro canto apropiado)</em></div>
+      <em style="font-size:0.85em;color:var(--texto-suave);display:block;margin-bottom:0.5rem">(Una persona enciende la segunda vela mientras se entona el canto, de ser posible durante la segunda estrofa)</em>
+      <span class="linea-canto" data-id="c2_1">Hoy se enciende una llama</span>
+      <span class="linea-canto" data-id="c2_2">en la corona de Adviento</span>
+      <span class="linea-canto" data-id="c2_3">que arda nuestra esperanza</span>
+      <span class="linea-canto" data-id="c2_4">en el corazón despierto</span>
+      <span class="linea-canto" data-id="c2_5">y al calor de la Madre</span>
+      <span class="linea-canto" data-id="c2_6">caminemos este tiempo</span>
+      <span class="numero-estrofa">— Estrofa 1 —</span>
+      <span class="linea-canto" data-id="c2_7">Un primer lucero se enciende</span>
+      <span class="linea-canto" data-id="c2_8">anunciando al Rey que viene</span>
+      <span class="linea-canto" data-id="c2_9">preparad corazones</span>
+      <span class="linea-canto" data-id="c2_10">allánense los senderos</span>
+      <span class="numero-estrofa">— Estrofa 2 —</span>
+      <span class="linea-canto" data-id="c2_11">Crecen nuestros anhelos al ver</span>
+      <span class="linea-canto" data-id="c2_12">la segunda llama nacer</span>
+      <span class="linea-canto" data-id="c2_13">como dulce rocío vendrá</span>
+      <span class="linea-canto" data-id="c2_14">el Mesías hecho Niño.</span>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g2_6"><span class="rol">Monitor:</span><span class="contenido">Elevemos ahora nuestras peticiones a Dios Padre y respondamos a cada una de ella: <strong>VEN SEÑOR JESÚS.</strong></span></div>
+    </div>
+
+    <div class="bloque bloque-peticiones">
+      <div class="peticion-item">
+        <span class="peticion-texto" data-id="p2_1">Te pedimos, Padre, por nuestra Santa Iglesia Católica que se prepara para la venida de tu Hijo, para que siempre tengamos fijos los ojos en Aquel que nos trae la reconciliación.</span>
+        <span class="peticion-respuesta">VEN SEÑOR JESÚS</span>
+      </div>
+      <div class="peticion-item">
+        <span class="peticion-texto" data-id="p2_2">Te rogamos por la paz en el mundo, para que en este tiempo de Adviento se viva con mayor intensidad el amor y la solidaridad.</span>
+        <span class="peticion-respuesta">VEN SEÑOR JESÚS</span>
+      </div>
+      <div class="peticion-item">
+        <span class="peticion-texto" data-id="p2_3">Te pedimos, Padre, por cada uno de nosotros, para que hagamos esfuerzos por caminar al encuentro del Señor Jesús, que es la «Luz del mundo».</span>
+        <span class="peticion-respuesta">VEN SEÑOR JESÚS</span>
+      </div>
+      <div class="peticion-item">
+        <span class="peticion-texto" data-id="p2_4">Te rogamos también por nuestra familia, para que a ejemplo de la familia de Nazaret vivamos el amor mutuo y nos preparemos para la venida de tu Hijo.</span>
+        <span class="peticion-respuesta">VEN SEÑOR JESÚS</span>
+      </div>
+      <div class="peticion-item">
+        <span class="peticion-texto" data-id="p2_5">Te pedimos que Santa María aliente nuestros pasos en este Adviento, y sea Ella quien nos enseñe a crecer en confianza y esperanza en la venida del Reconciliador.</span>
+        <span class="peticion-respuesta">VEN SEÑOR JESÚS <em style="font-weight:normal;font-size:0.85em">(se pueden añadir otras peticiones)</em></span>
+      </div>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g2_7"><span class="rol">Monitor:</span><span class="contenido">Acudamos a nuestra Madre para que nos otorgue abundantes gracias que nos ayuden a prepararnos, de la misma manera como Ella lo hizo, para recibir al Señor Jesús. Recemos juntos un Ave María. Terminemos este momento de oración cantando:</span></div>
+    </div>
+
+    <div class="bloque bloque-canto">
+      <div class="titulo-canto">🎵 Los Cielos y la Tierra</div>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase;font-size:0.95em" data-id="c2_r1">LOS CIELOS Y LA TIERRA EN TI SE ENCONTRARÁN,</span>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase;font-size:0.95em" data-id="c2_r2">MARÍA, DULCE ABRAZO QUE EL HOMBRE Y DIOS SE DAN.</span>
+      <span class="numero-estrofa">— Estrofa 1 —</span>
+      <span class="linea-canto" data-id="c2_e1">Las viejas profecías que hablaban del Señor, nos hablan la esperanza de Israel: la flor que nacerá de la tierra virginal, un hijo que sería el Emmanuel.</span>
+      <span class="numero-estrofa">— Estrofa 2 —</span>
+      <span class="linea-canto" data-id="c2_e2">Quien hizo las estrellas al Ángel le envió, que fuera Madre suya te pidió. Dios Todopoderoso no quiso renunciar al gozo de acunarse en tu querer.</span>
+      <span class="numero-estrofa">— Estrofa 3 —</span>
+      <span class="linea-canto" data-id="c2_e3">Los magos y pastores que fueron al portal hallaron en tus brazos a Jesús. Sabemos que a tu lado lo vamos a encontrar lo mismo en la alegría que en la cruz.</span>
+    </div>
+
+  </section>
+
+  <!-- ════════════════════════════════════
+       TERCER DOMINGO
+  ════════════════════════════════════ -->
+  <section id="domingo-3" class="domingo-seccion" style="display:none">
+
+    <div class="domingo-header">
+      <div class="domingo-titulo">Tercer Domingo<br>de Adviento</div>
+      <div class="icono-vela" data-velas="verde,verde,rosa"></div>
+    </div>
+
+    <div class="bloque bloque-indicaciones">
+      <div class="etiqueta-indicaciones">Indicaciones</div>
+      <div class="indicaciones-texto">La corona, al iniciar la oración deben estar encendidas la primera y la segunda vela de la corona. Crear un ambiente recogido, con poca luz. Es recomendable colocar una imagen de la Virgen al lado de la corona, con un cirio a sus pies. De este cirio se puede tomar la llama para encender la tercera vela de la corona.</div>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g3_1"><span class="rol">Todos:</span><span class="contenido">En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.</span></div>
+      <div class="linea-guion" data-id="g3_2"><span class="rol">Monitor:</span><span class="contenido">Estamos ya en la tercera semana de Adviento: aumenta nuestra alegría y nuestro júbilo por la venida del Señor Jesús, que está cada vez más cerca de nosotros. Empecemos nuestra oración cantando:</span></div>
+    </div>
+
+    <div class="bloque bloque-canto">
+      <div class="titulo-canto">🎵 Ven Pronto Señor <em style="font-weight:normal;font-size:0.85em">(u otro canto apropiado)</em></div>
+      <span class="numero-estrofa">— Estrofa 1 —</span>
+      <span class="linea-canto" data-id="c3_e1">¡Oh Pastor de la Casa de Israel!, trae a tu pueblo la ansiada salvación. Verbo eterno de la boca del Padre, fuiste anunciado por labios de profeta.</span>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase;margin-top:0.4rem" data-id="c3_r1">¡VEN PRONTO, SEÑOR!</span>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase" data-id="c3_r2">¡LLEGA, OH SALVADOR! (2v)</span>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase" data-id="c3_r3">¡VEN, SEÑOR JESÚS!</span>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase" data-id="c3_r4">¡VEN, LIBERADOR!</span>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase;margin-top:0.3rem" data-id="c3_r5">¡CIELOS, LLUEVAN SU JUSTICIA!</span>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase" data-id="c3_r6">¡ÁBRETE, TIERRA,</span>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase" data-id="c3_r7">HAZ GERMINAR AL SALVADOR! (2v)</span>
+      <span class="numero-estrofa">— Estrofa 2 —</span>
+      <span class="linea-canto" data-id="c3_e2">El clamor de los pueblos se levanta. Hijo de David, las naciones te esperan. Queremos la llegada de tu Reino. Ven a librar del pecado a los pueblos.</span>
+      <span class="numero-estrofa">— Estrofa 3 —</span>
+      <span class="linea-canto" data-id="c3_e3">Emmanuel, Salvador de las naciones, eres esperanza del pueblo peregrino. Sol naciente, esplendor de la justicia, Tú nos salvarás con tu brazo poderoso.</span>
+      <span class="numero-estrofa">— Estrofa 4 —</span>
+      <span class="linea-canto" data-id="c3_e4">Esperanza de una Mujer humilde: Ella es la Virgen que pronto dará a luz. Silenciosa, espera al Salvador: llega ya la hora de la liberación.</span>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g3_3"><span class="rol">Monitor:</span><span class="contenido">Madre de la Esperanza…</span></div>
+      <div class="linea-guion" data-id="g3_4"><span class="rol">Todos:</span><span class="contenido">Ruega por nosotros.</span></div>
+      <div class="linea-guion" data-id="g3_5"><span class="rol">Todos:</span><span class="contenido">En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.</span></div>
+      <div class="linea-guion" data-id="g3_6"><span class="rol">Monitor:</span><span class="contenido">Vamos a encender la tercera vela de nuestra corona de Adviento. El Señor está más cerca de nosotros y nos ilumina cada vez más. Abramos nuestro corazón, que muchas veces está en tinieblas, a la luz admirable de su amor.</span></div>
+      <div class="linea-guion" data-id="g3_7"><span class="rol">Lector:</span><span class="contenido">Lectura tomada del Evangelio según San Lucas: «La gente le preguntaba: "Pues ¿qué debemos hacer?" Y él les respondía: "El que tenga dos túnicas, que las reparta con el que no tiene; el que tenga para comer, haga lo mismo". Vinieron también publicanos a bautizarse, y le dijeron: "Maestro, ¿qué debemos hacer?" Él les dijo: "No exijáis más de lo que os está fijado". Preguntaron también unos soldados: "Y nosotros ¿qué debemos hacer?" Él les dijo: "No hagáis extorsión a nadie, no hagáis denuncias falsas, y contentaos con vuestra soldada". Como el pueblo estaba a la espera, andaban todos pensando en sus corazones acerca de Juan, si no sería él el Cristo; respondió Juan a todos diciendo: "Yo os bautizo con agua; pero viene el que es más fuerte que yo, y no soy digno de desatarle la correa de sus sandalias. Él os bautizará en Espíritu Santo y fuego. En su mano tiene el bieldo para limpiar su era y recoger el trigo en su granero; pero la paja la quemará con fuego que no se apaga". Y, con otras muchas exhortaciones, anunciaba al pueblo la Buena Nueva».</span></div>
+      <div class="linea-guion" data-id="g3_8"><span class="rol">Monitor:</span><span class="contenido">Vamos a encender la tercera vela de nuestra corona. Cantemos:</span></div>
+    </div>
+
+    <div class="bloque bloque-canto">
+      <div class="titulo-canto">🎵 Hoy se Enciende una Llama <em style="font-weight:normal;font-size:0.85em">(u otro canto apropiado)</em></div>
+      <span class="linea-canto" data-id="c3_1">Hoy se enciende una llama</span>
+      <span class="linea-canto" data-id="c3_2">en la corona de Adviento</span>
+      <span class="linea-canto" data-id="c3_3">que arda nuestra esperanza</span>
+      <span class="linea-canto" data-id="c3_4">en el corazón despierto</span>
+      <span class="linea-canto" data-id="c3_5">y al calor de la Madre</span>
+      <span class="linea-canto" data-id="c3_6">caminemos este tiempo</span>
+      <span class="numero-estrofa">— Estrofa 1 —</span>
+      <span class="linea-canto" data-id="c3_7">Un primer lucero se enciende</span>
+      <span class="linea-canto" data-id="c3_8">anunciando al Rey que viene</span>
+      <span class="linea-canto" data-id="c3_9">preparad corazones</span>
+      <span class="linea-canto" data-id="c3_10">allánense los senderos</span>
+      <span class="numero-estrofa">— Estrofa 2 —</span>
+      <span class="linea-canto" data-id="c3_11">Crecen nuestros anhelos al ver</span>
+      <span class="linea-canto" data-id="c3_12">la segunda llama nacer</span>
+      <span class="linea-canto" data-id="c3_13">como dulce rocío vendrá</span>
+      <span class="linea-canto" data-id="c3_14">el Mesías hecho Niño.</span>
+      <span class="numero-estrofa">— Estrofa 3 —</span>
+      <span class="linea-canto" data-id="c3_15">Nuestro gozo hoy quiere cantar</span>
+      <span class="linea-canto" data-id="c3_16">por ver tres luceros brillar</span>
+      <span class="linea-canto" data-id="c3_17">con María esperamos al Niño</span>
+      <span class="linea-canto" data-id="c3_18">con alegría.</span>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g3_9"><span class="rol">Monitor:</span><span class="contenido">Acudamos ahora a Santa María, que colaborando con el Plan del Padre permitió que la luz del Señor ilumine a la humanidad, y pidámosle que siga intercediendo por nosotros en este tiempo de preparación. Recemos juntos la oración.</span></div>
+    </div>
+
+    <div class="bloque bloque-oracion">
+      <span class="linea-oracion" data-id="o3_1">Brillante Luna de la Nueva Evangelización,</span>
+      <span class="linea-oracion" data-id="o3_2">que con tu fulgor iluminas la noche</span>
+      <span class="linea-oracion" data-id="o3_3">por la que tantos deambulan sin rumbo</span>
+      <span class="linea-oracion" data-id="o3_4">en el rumbo de la «cultura de muerte»</span>
+      <span class="linea-oracion" data-id="o3_5">alumbra todo humano caminar con la luz</span>
+      <span class="linea-oracion" data-id="o3_6">del Señor Jesús que sin igual sabes reflejar.</span>
+      <span class="linea-oracion" data-id="o3_7">Que así sea. Amén.</span>
+    </div>
+
+  </section>
+
+  <!-- ════════════════════════════════════
+       CUARTO DOMINGO
+  ════════════════════════════════════ -->
+  <section id="domingo-4" class="domingo-seccion" style="display:none">
+
+    <div class="domingo-header">
+      <div class="domingo-titulo">Cuarto Domingo<br>de Adviento</div>
+      <div class="icono-vela" data-velas="verde,verde,rosa,verde"></div>
+    </div>
+
+    <div class="bloque bloque-indicaciones">
+      <div class="etiqueta-indicaciones">Indicaciones</div>
+      <div class="indicaciones-texto">La corona al iniciar la oración debe estar encendidas las anteriores velas de la corona. Crear un ambiente recogido, con poca luz. Es recomendable colocar una imagen de la Virgen al lado de la corona, con un cirio a sus pies. De este cirio se puede tomar la llama para encender la cuarta vela de la corona.</div>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g4_1"><span class="rol">Todos:</span><span class="contenido">En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.</span></div>
+      <div class="linea-guion" data-id="g4_2"><span class="rol">Monitor:</span><span class="contenido">Alegrémonos porque el Señor está cerca de nosotros y viene a traernos la reconciliación. Encendemos la cuarta y última vela de nuestra corona. Que este símbolo nos recuerde la proximidad de la venida del Señor Jesús, que viene a traernos alegría y esperanza. Iniciemos la oración de esta semana cantando:</span></div>
+    </div>
+
+    <div class="bloque bloque-canto">
+      <div class="titulo-canto">🎵 Morada de la Luz <em style="font-weight:normal;font-size:0.85em">(u otro canto apropiado)</em></div>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase;font-size:0.95em" data-id="c4_r1">CELEBREMOS UNIDOS A LA VIRGEN MARÍA,</span>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase;font-size:0.95em" data-id="c4_r2">PORQUE ESTÁBAMOS CIEGOS Y NOS DIO LA LUZ EL DÍA.</span>
+      <span class="numero-estrofa">— Estrofa 1 —</span>
+      <span class="linea-canto" data-id="c4_e1">Mujer tan silenciosa y encumbrada, ahora más que el sol, recibes en tu vientre al mismo Dios, al que es tu Creador.</span>
+      <span class="numero-estrofa">— Estrofa 2 —</span>
+      <span class="linea-canto" data-id="c4_e2">Lo que Eva en una tarde misteriosa buscando nos perdió, Tú, Madre, lo devuelves florecido en fruto salvador.</span>
+      <span class="numero-estrofa">— Estrofa 3 —</span>
+      <span class="linea-canto" data-id="c4_e3">Tú que eres bella puerta del Rey sumo, Morada de la Luz, la puerta nos abriste de los cielos al darnos a Jesús.</span>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g4_3"><span class="rol">Monitor:</span><span class="contenido">Se pueden hacer algunas peticiones acudiendo a la intercesión de la Virgen María respondiendo después de cada petición: <strong>POR INTERCESIÓN DE TU MADRE, ESCÚCHANOS SEÑOR</strong></span></div>
+      <div class="linea-guion" data-id="g4_4"><span class="rol">Monitor:</span><span class="contenido">Oremos.</span></div>
+    </div>
+
+    <div class="bloque bloque-oracion">
+      <span class="linea-oracion" data-id="o4_1">Padre misericordioso,</span>
+      <span class="linea-oracion" data-id="o4_2">que quisiste que tu Hijo se encarnara</span>
+      <span class="linea-oracion" data-id="o4_3">en el seno de Santa María Virgen,</span>
+      <span class="linea-oracion" data-id="o4_4">escucha nuestras súplicas</span>
+      <span class="linea-oracion" data-id="o4_5">y concédenos tu gracia</span>
+      <span class="linea-oracion" data-id="o4_6">para que sepamos acoger al Señor Jesús, tu Hijo,</span>
+      <span class="linea-oracion" data-id="o4_7">que contigo vive y reina en unidad del Espíritu Santo</span>
+      <span class="linea-oracion" data-id="o4_8">y es Dios por los siglos de los siglos.</span>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g4_5"><span class="rol">Todos:</span><span class="contenido">Amén.</span></div>
+      <div class="linea-guion" data-id="g4_6"><span class="rol">Todos:</span><span class="contenido">En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.</span></div>
+      <div class="linea-guion" data-id="g4_7"><span class="rol">Lector:</span><span class="contenido">Lectura tomada del Evangelio según San Lucas: «En aquellos días, se levantó María y se fue con prontitud a la región montañosa, a una ciudad de Judá; entró en casa de Zacarías y saludó a Isabel. Y sucedió que, en cuanto oyó Isabel el saludo de María, saltó de gozo el niño en su seno; y quedó llena del Espíritu Santo, y exclamó a grandes voces: "Bendita tú entre las mujeres y bendito el fruto de tu vientre; ¿quién soy yo para que me visite la madre de mi Señor? Pues, apenas llegó a mis oídos la voz de tu saludo, saltó de gozo el niño en mi seno. ¡Feliz la que ha creído que se cumplirán las cosas que le fueron dichas de parte del Señor!" Y dijo María: "Engrandece mi alma al Señor y mi espíritu se alegra en Dios mi salvador porque ha puesto los ojos en la humildad de su sierva, por eso desde ahora todas las generaciones me llamarán bienaventurada"».</span></div>
+      <div class="linea-guion" data-id="g4_8"><span class="rol">Monitor:</span><span class="contenido">La presencia del Señor Jesús entre nosotros nos llena de gozo y alegría. Es la Madre quien nos lo hace cercano, quien permite que esa Luz llegue a nosotros e ilumine nuestra vida. En compañía de Santa María encomendamos la última vela de nuestra corona de Adviento mientras cantamos.</span></div>
+    </div>
+
+    <div class="bloque bloque-canto">
+      <div class="titulo-canto">🎵 Hoy se Enciende una Llama <em style="font-weight:normal;font-size:0.85em">(u otro canto apropiado)</em></div>
+      <em style="font-size:0.85em;color:var(--texto-suave);display:block;margin-bottom:0.5rem">(Una persona enciende la cuarta vela mientras se entona el canto, de ser posible durante la cuarta estrofa)</em>
+      <span class="linea-canto" data-id="c4_1">Hoy se enciende una llama</span>
+      <span class="linea-canto" data-id="c4_2">en la corona de Adviento</span>
+      <span class="linea-canto" data-id="c4_3">que arda nuestra esperanza</span>
+      <span class="linea-canto" data-id="c4_4">en el corazón despierto</span>
+      <span class="linea-canto" data-id="c4_5">y al calor de la Madre</span>
+      <span class="linea-canto" data-id="c4_6">caminemos este tiempo</span>
+      <span class="numero-estrofa">— Estrofa 1 —</span>
+      <span class="linea-canto" data-id="c4_7">Un primer lucero se enciende</span>
+      <span class="linea-canto" data-id="c4_8">anunciando al Rey que viene</span>
+      <span class="linea-canto" data-id="c4_9">preparad corazones</span>
+      <span class="linea-canto" data-id="c4_10">allánense los senderos</span>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g4_9"><span class="rol">Monitor:</span><span class="contenido">Terminemos nuestra oración cantando:</span></div>
+    </div>
+
+    <div class="bloque bloque-canto">
+      <div class="titulo-canto">🎵 Madre Nuestra <em style="font-weight:normal;font-size:0.85em">(u otro canto apropiado)</em></div>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase;font-size:0.95em" data-id="c4_m1">MADRE NUESTRA, QUE EN MEDIO DE LA NOCHE</span>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase;font-size:0.95em" data-id="c4_m2">DISTE AL MUNDO LA LUZ DEL REDENTOR,</span>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase;font-size:0.95em" data-id="c4_m3">DANOS HOY OTRA VEZ AL ESPERADO,</span>
+      <span class="linea-canto" style="font-weight:bold;text-transform:uppercase;font-size:0.95em" data-id="c4_m4">QUE ANDAMOS COMO OVEJAS SIN PASTOR. (2v)</span>
+      <span class="numero-estrofa">— Estrofa 1 —</span>
+      <span class="linea-canto" data-id="c4_me1">María se llamaba la Virgen que, ante el Ángel, aceptando el llamado un "Sí" rotundo dio. En esa Madre nuestra el que hizo tierra y cielo, Dios Todopoderoso, un día se encarnó.</span>
+      <span class="numero-estrofa">— Estrofa 2 —</span>
+      <span class="linea-canto" data-id="c4_me2">Aquel a quien adoran el sol y las estrellas, el que viste las flores y amansa el fiero mar, Dios que a todos ama, con toda su grandeza del seno de María muy pronto nacerá.</span>
+    </div>
+
+    <div class="bloque">
+      <div class="linea-guion" data-id="g4_10"><span class="rol">Todos:</span><span class="contenido">En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.</span></div>
+    </div>
+
+  </section>
+
+</main>
+
+<!-- ═══ PANEL DIRECTOR ═══ -->
+<div id="panel-director">
+  <div class="director-inner">
+    <h3>🎙️ Director</h3>
+    <div class="btns-director-row">
+      <button class="btn-director" onclick="lineaAnterior()">▲</button>
+      <button class="btn-director" onclick="lineaSiguiente()">▼</button>
+      <button class="btn-director" onclick="reiniciarLinea()">↺</button>
+    </div>
+    <div id="estado-sync">⚡ Local (sin sync)</div>
+  </div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════════════════════
+//  CONFIGURACIÓN FIREBASE
+//  Para activar la sincronización multidispositivo:
+//  1. Crea un proyecto en https://console.firebase.google.com
+//  2. Agrega una Realtime Database
+//  3. Reemplaza los valores de FIREBASE_CONFIG con los tuyos
+//  4. Cambia FIREBASE_ACTIVO a true
+// ═══════════════════════════════════════════════════════════
+const FIREBASE_ACTIVO = false;
+const FIREBASE_CONFIG = {
+  apiKey: "TU_API_KEY",
+  authDomain: "TU_PROYECTO.firebaseapp.com",
+  databaseURL: "https://TU_PROYECTO-default-rtdb.firebaseio.com",
+  projectId: "TU_PROYECTO",
+  storageBucket: "TU_PROYECTO.appspot.com",
+  messagingSenderId: "TU_SENDER_ID",
+  appId: "TU_APP_ID"
+};
+
+// ═══════════════════════════════════════════════════════════
+//  ESTADO DE LA APP
+// ═══════════════════════════════════════════════════════════
+let domingoActual = 1;
+let esDirector = new URLSearchParams(location.search).has('director');
+let lineaActualId = null;
+let todasLasLineas = [];
+let firebaseDB = null;
+let syncRef = null;
+
+// ═══════════════════════════════════════════════════════════
+//  SVG DE VELAS
+// ═══════════════════════════════════════════════════════════
+const COLORES_VELA = {
+  verde: { cuerpo: '#2d6a2d', base: '#1e4a1e' },
+  rosa:  { cuerpo: '#c084fc', base: '#86198f' },
+};
+
+function velasSVG(colores) {
+  return colores.map(c => {
+    const { cuerpo, base } = COLORES_VELA[c] || COLORES_VELA.verde;
+    return `<svg viewBox="0 0 14 36" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="7" cy="4.5" rx="3" ry="4.5" fill="#f59e0b" opacity="0.95"/>
+      <rect x="3" y="8" width="8" height="22" rx="2" fill="${cuerpo}"/>
+      <rect x="4" y="28" width="6" height="4" rx="1" fill="${base}"/>
+    </svg>`;
+  }).join('');
+}
+
+function renderizarVelas() {
+  document.querySelectorAll('[data-velas]').forEach(el => {
+    const colores = el.dataset.velas.split(',');
+    el.innerHTML = velasSVG(colores);
+  });
+}
+
+// ═══════════════════════════════════════════════════════════
+//  INICIALIZACIÓN
+// ═══════════════════════════════════════════════════════════
+document.addEventListener('DOMContentLoaded', () => {
+  renderizarVelas();
+  // Detectar domingo actual por fecha
+  const ahora = new Date();
+  const domingoDetectado = detectarDomingo(ahora);
+  if (domingoDetectado) irDomingo(domingoDetectado, false);
+
+  // Panel director
+  if (esDirector) {
+    document.getElementById('panel-director').classList.add('visible');
+    document.getElementById('btn-director').classList.add('activo');
+    document.body.classList.add('director-visible');
+  }
+
+  // Firebase
+  if (FIREBASE_ACTIVO) {
+    iniciarFirebase();
+  } else {
+    document.getElementById('estado-sync').textContent = '📴 Modo local';
+  }
+
+  // Indexar líneas del domingo actual
+  indexarLineas();
+});
+
+function detectarDomingo(fecha) {
+  // Domingos de Adviento 2026
+  const domingos = [
+    new Date('2026-11-29'), // 1er
+    new Date('2026-12-06'), // 2do
+    new Date('2026-12-13'), // 3er
+    new Date('2026-12-20'), // 4to
+  ];
+  for (let i = domingos.length - 1; i >= 0; i--) {
+    if (fecha >= domingos[i]) return i + 1;
+  }
+  return 1;
+}
+
+// ═══════════════════════════════════════════════════════════
+//  NAVEGACIÓN DE DOMINGOS
+// ═══════════════════════════════════════════════════════════
+function irDomingo(n, animate = true) {
+  document.querySelectorAll('.domingo-seccion').forEach(s => s.style.display = 'none');
+  document.querySelectorAll('.tab-domingo').forEach(t => t.classList.remove('activo'));
+
+  document.getElementById('domingo-' + n).style.display = 'block';
+  document.querySelector('[data-domingo="' + n + '"]').classList.add('activo');
+  domingoActual = n;
+  lineaActualId = null;
+
+  if (animate) window.scrollTo({ top: 0, behavior: 'smooth' });
+  indexarLineas();
+}
+
+// ═══════════════════════════════════════════════════════════
+//  LECTURA GUIADA
+// ═══════════════════════════════════════════════════════════
+function indexarLineas() {
+  const seccion = document.getElementById('domingo-' + domingoActual);
+  todasLasLineas = Array.from(seccion.querySelectorAll('[data-id]'));
+}
+
+function resaltarLinea(id) {
+  // Quitar resaltado anterior
+  document.querySelectorAll('.resaltada').forEach(el => el.classList.remove('resaltada'));
+
+  if (!id) { lineaActualId = null; return; }
+
+  const el = document.querySelector('[data-id="' + id + '"]');
+  if (!el) return;
+
+  el.classList.add('resaltada');
+  lineaActualId = id;
+
+  // Scroll suave
+  el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function lineaSiguiente() {
+  indexarLineas();
+  if (todasLasLineas.length === 0) return;
+
+  if (!lineaActualId) {
+    const primero = todasLasLineas[0];
+    if (primero) aplicarCambioLinea(primero.dataset.id);
+    return;
+  }
+
+  const idx = todasLasLineas.findIndex(el => el.dataset.id === lineaActualId);
+  if (idx < todasLasLineas.length - 1) {
+    aplicarCambioLinea(todasLasLineas[idx + 1].dataset.id);
+  }
+}
+
+function lineaAnterior() {
+  indexarLineas();
+  if (!lineaActualId) return;
+
+  const idx = todasLasLineas.findIndex(el => el.dataset.id === lineaActualId);
+  if (idx > 0) {
+    aplicarCambioLinea(todasLasLineas[idx - 1].dataset.id);
+  } else {
+    aplicarCambioLinea(null);
+  }
+}
+
+function reiniciarLinea() {
+  aplicarCambioLinea(null);
+}
+
+function aplicarCambioLinea(id) {
+  resaltarLinea(id);
+  if (FIREBASE_ACTIVO && esDirector && syncRef) {
+    syncRef.set({
+      domingo: domingoActual,
+      linea: id || '',
+      ts: Date.now()
+    });
+  }
+}
+
+// ═══════════════════════════════════════════════════════════
+//  FIREBASE (opcional)
+// ═══════════════════════════════════════════════════════════
+function iniciarFirebase() {
+  try {
+    // Firebase se carga dinámicamente solo si está activo
+    const script1 = document.createElement('script');
+    script1.src = 'https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js';
+    script1.onload = () => {
+      const script2 = document.createElement('script');
+      script2.src = 'https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js';
+      script2.onload = () => {
+        try {
+          firebase.initializeApp(FIREBASE_CONFIG);
+          firebaseDB = firebase.database();
+          syncRef = firebaseDB.ref('adviento/estado');
+
+          document.getElementById('estado-sync').textContent = '🔥 Firebase conectado';
+
+          if (!esDirector) {
+            // Participantes escuchan
+            syncRef.on('value', snap => {
+              const data = snap.val();
+              if (!data) return;
+              if (data.domingo !== domingoActual) irDomingo(data.domingo);
+              resaltarLinea(data.linea || null);
+            });
+          } else {
+            document.getElementById('estado-sync').textContent = '🔥 Director activo';
+          }
+        } catch(e) {
+          document.getElementById('estado-sync').textContent = '❌ Error Firebase';
+        }
+      };
+      document.head.appendChild(script2);
+    };
+    document.head.appendChild(script1);
+  } catch(e) {
+    document.getElementById('estado-sync').textContent = '❌ Error al cargar Firebase';
+  }
+}
+
+// ═══════════════════════════════════════════════════════════
+//  TEMA CLARO / OSCURO
+// ═══════════════════════════════════════════════════════════
+// ── Tamaño de fuente ajustable ─────────────────
+let nivelFuente = 0; // rango -2 a +4
+function aplicarFuente() {
+  const base = 20 + nivelFuente * 2; // cada paso = 2px
+  const r = document.documentElement;
+  r.style.setProperty('--fuente-base', base + 'px');
+  r.style.setProperty('--fuente-texto', base + 'px');
+  r.style.setProperty('--fuente-rol', (base - 1) + 'px');
+  try { localStorage.setItem('nivelFuente', nivelFuente); } catch(e) {}
+}
+function cambiarFuente(dir) {
+  nivelFuente = Math.max(-2, Math.min(4, nivelFuente + dir));
+  aplicarFuente();
+}
+// Restaurar al cargar
+(function() {
+  try {
+    const saved = localStorage.getItem('nivelFuente');
+    if (saved !== null) { nivelFuente = parseInt(saved); aplicarFuente(); }
+  } catch(e) {}
+})();
+
+function toggleTema() {
+  const body = document.body;
+  const btn = document.getElementById('btn-tema');
+  if (body.dataset.theme === 'dark') {
+    body.dataset.theme = 'light';
+    btn.textContent = '🌙 Oscuro';
+  } else {
+    body.dataset.theme = 'dark';
+    btn.textContent = '☀️ Claro';
+  }
+}
+
+// ═══════════════════════════════════════════════════════════
+//  MODO DIRECTOR (toggle desde botón)
+// ═══════════════════════════════════════════════════════════
+function toggleDirector() {
+  esDirector = !esDirector;
+  const panel = document.getElementById('panel-director');
+  const btn = document.getElementById('btn-director');
+  if (esDirector) {
+    panel.classList.add('visible');
+    btn.classList.add('activo');
+    document.body.classList.add('director-visible');
+    indexarLineas();
+  } else {
+    panel.classList.remove('visible');
+    btn.classList.remove('activo');
+    document.body.classList.remove('director-visible');
+  }
+}
+
+// ═══════════════════════════════════════════════════════════
+//  TECLADO (TV / presentación)
+// ═══════════════════════════════════════════════════════════
+document.addEventListener('keydown', e => {
+  if (!esDirector) return;
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') {
+    e.preventDefault(); lineaSiguiente();
+  }
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+    e.preventDefault(); lineaAnterior();
+  }
+  if (e.key === 'r' || e.key === 'R') reiniciarLinea();
+  if (e.key >= '1' && e.key <= '4') irDomingo(parseInt(e.key));
+});
+</script>
+</body>
+</html>
