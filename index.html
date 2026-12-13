@@ -370,6 +370,36 @@ body.director-visible #main { padding-bottom: 70px; }
   .domingo-titulo { font-size: clamp(28px, 8vw, 40px); }
   /* panel director es full-width bottom */
 }
+
+/* ═══════════════════════════════════════════
+   CANCIONERO
+═══════════════════════════════════════════ */
+.btn-cancionero {
+  display: block; margin: 1.5rem auto; padding: 0.6rem 1.6rem;
+  background: var(--oro); color: #fff; border: none; border-radius: 999px;
+  font-family: 'Jost', sans-serif; font-size: var(--fuente-rol); font-weight: 700;
+  cursor: pointer; box-shadow: 0 2px 8px var(--sombra);
+}
+.indice-cantos { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-bottom: 1.5rem; }
+.indice-cantos button {
+  background: var(--bg-panel); color: var(--texto); border: 1px solid var(--oro);
+  border-radius: 999px; padding: 0.35rem 0.9rem; font-family: inherit;
+  font-size: calc(var(--fuente-texto) * 0.8); cursor: pointer;
+}
+.canto { margin-bottom: 2.5rem; scroll-margin-top: 150px; text-align: center; }
+.canto .titulo-canto { font-size: calc(var(--fuente-texto) * 1.15); border-bottom: 2px solid var(--oro); padding-bottom: 0.3rem; }
+.parrafo {
+  font-size: var(--fuente-texto); line-height: 1.6; text-wrap: balance;
+  padding: 0.6rem 0.5rem; margin: 0.5rem 0; border-radius: 8px;
+  scroll-margin-top: 150px; transition: background 0.15s;
+}
+.parrafo.coro { background: rgba(200,150,12,0.08); font-weight: 700; text-transform: uppercase; font-size: calc(var(--fuente-texto) * 0.95); }
+.parrafo.resaltada { background: var(--highlight); box-shadow: inset 0 0 0 2px var(--oro); }
+.parrafo .numero-estrofa { margin: 0 0 0.2rem; }
+@media (min-width: 1200px) and (orientation: landscape) {
+  .parrafo { font-size: calc(var(--fuente-texto) * 1.25); }
+  .parrafo.coro { font-size: calc(var(--fuente-texto) * 1.15); }
+}
 </style>
 </head>
 <body data-theme="light">
@@ -656,6 +686,7 @@ body.director-visible #main { padding-bottom: 70px; }
 
     <div class="bloque bloque-canto">
       <div class="titulo-canto">🎵 Hoy se Enciende una Llama <em style="font-weight:normal;font-size:0.85em">(u otro canto apropiado)</em></div>
+      <span class="numero-estrofa">— Coro —</span>
       <span class="linea-canto" data-id="c3_1">Hoy se enciende una llama</span>
       <span class="linea-canto" data-id="c3_2">en la corona de Adviento</span>
       <span class="linea-canto" data-id="c3_3">que arda nuestra esperanza</span>
@@ -667,16 +698,37 @@ body.director-visible #main { padding-bottom: 70px; }
       <span class="linea-canto" data-id="c3_8">anunciando al Rey que viene</span>
       <span class="linea-canto" data-id="c3_9">preparad corazones</span>
       <span class="linea-canto" data-id="c3_10">allánense los senderos</span>
+      <span class="numero-estrofa">— Coro —</span>
+      <span class="linea-canto" data-id="c3_k1_1">Hoy se enciende una llama</span>
+      <span class="linea-canto" data-id="c3_k1_2">en la corona de Adviento</span>
+      <span class="linea-canto" data-id="c3_k1_3">que arda nuestra esperanza</span>
+      <span class="linea-canto" data-id="c3_k1_4">en el corazón despierto</span>
+      <span class="linea-canto" data-id="c3_k1_5">y al calor de la Madre</span>
+      <span class="linea-canto" data-id="c3_k1_6">caminemos este tiempo</span>
       <span class="numero-estrofa">— Estrofa 2 —</span>
       <span class="linea-canto" data-id="c3_11">Crecen nuestros anhelos al ver</span>
       <span class="linea-canto" data-id="c3_12">la segunda llama nacer</span>
       <span class="linea-canto" data-id="c3_13">como dulce rocío vendrá</span>
       <span class="linea-canto" data-id="c3_14">el Mesías hecho Niño.</span>
+      <span class="numero-estrofa">— Coro —</span>
+      <span class="linea-canto" data-id="c3_k2_1">Hoy se enciende una llama</span>
+      <span class="linea-canto" data-id="c3_k2_2">en la corona de Adviento</span>
+      <span class="linea-canto" data-id="c3_k2_3">que arda nuestra esperanza</span>
+      <span class="linea-canto" data-id="c3_k2_4">en el corazón despierto</span>
+      <span class="linea-canto" data-id="c3_k2_5">y al calor de la Madre</span>
+      <span class="linea-canto" data-id="c3_k2_6">caminemos este tiempo</span>
       <span class="numero-estrofa">— Estrofa 3 —</span>
       <span class="linea-canto" data-id="c3_15">Nuestro gozo hoy quiere cantar</span>
       <span class="linea-canto" data-id="c3_16">por ver tres luceros brillar</span>
       <span class="linea-canto" data-id="c3_17">con María esperamos al Niño</span>
       <span class="linea-canto" data-id="c3_18">con alegría.</span>
+      <span class="numero-estrofa">— Coro —</span>
+      <span class="linea-canto" data-id="c3_k3_1">Hoy se enciende una llama</span>
+      <span class="linea-canto" data-id="c3_k3_2">en la corona de Adviento</span>
+      <span class="linea-canto" data-id="c3_k3_3">que arda nuestra esperanza</span>
+      <span class="linea-canto" data-id="c3_k3_4">en el corazón despierto</span>
+      <span class="linea-canto" data-id="c3_k3_5">y al calor de la Madre</span>
+      <span class="linea-canto" data-id="c3_k3_6">caminemos este tiempo</span>
     </div>
 
     <div class="bloque">
@@ -692,6 +744,8 @@ body.director-visible #main { padding-bottom: 70px; }
       <span class="linea-oracion" data-id="o3_6">del Señor Jesús que sin igual sabes reflejar.</span>
       <span class="linea-oracion" data-id="o3_7">Que así sea. Amén.</span>
     </div>
+
+    <button class="btn-cancionero" onclick="abrirCancionero()">♫ Cancionero</button>
 
   </section>
 
@@ -753,6 +807,7 @@ body.director-visible #main { padding-bottom: 70px; }
     <div class="bloque bloque-canto">
       <div class="titulo-canto">🎵 Hoy se Enciende una Llama <em style="font-weight:normal;font-size:0.85em">(u otro canto apropiado)</em></div>
       <em style="font-size:0.85em;color:var(--texto-suave);display:block;margin-bottom:0.5rem">(Una persona enciende la cuarta vela mientras se entona el canto, de ser posible durante la cuarta estrofa)</em>
+      <span class="numero-estrofa">— Coro —</span>
       <span class="linea-canto" data-id="c4_1">Hoy se enciende una llama</span>
       <span class="linea-canto" data-id="c4_2">en la corona de Adviento</span>
       <span class="linea-canto" data-id="c4_3">que arda nuestra esperanza</span>
@@ -764,6 +819,13 @@ body.director-visible #main { padding-bottom: 70px; }
       <span class="linea-canto" data-id="c4_8">anunciando al Rey que viene</span>
       <span class="linea-canto" data-id="c4_9">preparad corazones</span>
       <span class="linea-canto" data-id="c4_10">allánense los senderos</span>
+      <span class="numero-estrofa">— Coro —</span>
+      <span class="linea-canto" data-id="c4_k1_1">Hoy se enciende una llama</span>
+      <span class="linea-canto" data-id="c4_k1_2">en la corona de Adviento</span>
+      <span class="linea-canto" data-id="c4_k1_3">que arda nuestra esperanza</span>
+      <span class="linea-canto" data-id="c4_k1_4">en el corazón despierto</span>
+      <span class="linea-canto" data-id="c4_k1_5">y al calor de la Madre</span>
+      <span class="linea-canto" data-id="c4_k1_6">caminemos este tiempo</span>
     </div>
 
     <div class="bloque">
@@ -786,6 +848,58 @@ body.director-visible #main { padding-bottom: 70px; }
       <div class="linea-guion" data-id="g4_10"><span class="rol">Todos:</span><span class="contenido">En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.</span></div>
     </div>
 
+    <button class="btn-cancionero" onclick="abrirCancionero()">♫ Cancionero</button>
+
+  </section>
+
+  <!-- ═══ CANCIONERO ═══ -->
+  <section id="domingo-5" class="domingo-seccion" style="display:none">
+    <div class="domingo-header"><h1 class="domingo-titulo">♫ Cancionero</h1></div>
+    <button class="btn-cancionero" onclick="volverDomingo()">← Volver</button>
+    <div class="indice-cantos">
+      <button onclick="irCanto(1)">Vamos, Pastores</button>
+      <button onclick="irCanto(2)">La Canción del Tamborilero</button>
+      <button onclick="irCanto(3)">Cholito Jesús</button>
+      <button onclick="irCanto(4)">La Virgen va Caminando</button>
+      <button onclick="irCanto(5)">Regalos a Jesús</button>
+      <button onclick="irCanto(6)">Alegría</button>
+    </div>
+    <article class="canto" id="canto-1">
+      <h2 class="titulo-canto">♪ Vamos, Pastores</h2>
+      <p class="parrafo coro" data-id="s1_1"><span class="numero-estrofa">— Coro —</span>Vamos, pastores, vamos, vamos a Belén<br>a ver en aquel Niño la gloria del Edén. (2v)<br>La gloria del Edén. (2v)</p>
+      <p class="parrafo estrofa" data-id="s1_2"><span class="numero-estrofa">— Estrofa 1 —</span>¡Oh, qué precioso Niño!, yo me muero por él;<br>su boquita me encanta, sus ojitos también.<br>El padre lo acaricia, la madre mira en él,<br>y los dos, extasiados, contemplan a aquel ser,<br>contemplan a aquel ser, sí...</p>
+    </article>
+    <article class="canto" id="canto-2">
+      <h2 class="titulo-canto">♪ La Canción del Tamborilero</h2>
+      <p class="parrafo estrofa" data-id="s2_1"><span class="numero-estrofa">— Estrofa 1 —</span>El camino que lleva a Belén<br>baja hasta el valle que la nieve cubrió;<br>los pastorcillos quieren ver a su Rey,<br>le traen regalos en su humilde zurrón,<br>al Redentor, al Redentor.<br>¡Ha nacido en un portal de Belén el Niño Dios!</p>
+      <p class="parrafo estrofa" data-id="s2_2"><span class="numero-estrofa">— Estrofa 2 —</span>Yo quisiera poner a tus pies<br>algún presente que te agrade, Señor,<br>mas Tú ya sabes que soy pobre también<br>y no poseo más que un viejo tambor,<br>viejo tambor, viejo tambor.<br>¡En tu honor frente al Portal tocaré con mi tambor!</p>
+    </article>
+    <article class="canto" id="canto-3">
+      <h2 class="titulo-canto">♪ Cholito Jesús</h2>
+      <p class="parrafo estrofa" data-id="s3_1"><span class="numero-estrofa">— Estrofa 1 —</span>Al Niño Dios le llevamos<br>un ponchito de color,<br>un chullito muy serrano,<br>zapatitos de algodón.</p>
+      <p class="parrafo coro" data-id="s3_2"><span class="numero-estrofa">— Coro —</span>Todos te gritarán: «Cholito,<br>¿de dónde llegaste tú? Cholito».<br>Todos te creerán, Cholito,<br>que naciste en el Perú.</p>
+      <p class="parrafo estrofa" data-id="s3_3"><span class="numero-estrofa">— Estrofa 2 —</span>A la Virgen le llevamos<br>un mantón abrigador,<br>a San José una quena,<br>un charango y un tambor.</p>
+    </article>
+    <article class="canto" id="canto-4">
+      <h2 class="titulo-canto">♪ La Virgen va Caminando</h2>
+      <p class="parrafo estrofa" data-id="s4_1"><span class="numero-estrofa">— Estrofa 1 —</span>La Virgen se está peinando<br>entre cortina y cortina,<br>los cabellos son de oro,<br>el peine de plata fina.</p>
+      <p class="parrafo coro" data-id="s4_2"><span class="numero-estrofa">— Coro —</span>Pero mira como beben los peces en el río.<br>Pero mira como beben por ver a Dios nacido.<br>Beben y beben y vuelven a beber<br>los peces en el río por ver a Dios nacer.</p>
+      <p class="parrafo estrofa" data-id="s4_3"><span class="numero-estrofa">— Estrofa 2 —</span>La Virgen está lavando<br>y se descuelga el lucero,<br>los pajarillos cantando,<br>el romero florecido.</p>
+    </article>
+    <article class="canto" id="canto-5">
+      <h2 class="titulo-canto">♪ Regalos a Jesús</h2>
+      <p class="parrafo coro" data-id="s5_1"><span class="numero-estrofa">— Coro —</span>Vamos a Belén a adorar al Niño Dios,<br>a llevarle unos regalos, yo le doy mi corazón. (2v)</p>
+      <p class="parrafo estrofa" data-id="s5_2"><span class="numero-estrofa">— Estrofa 1 —</span>A ver al Niño Jesús he venido de Ayacucho;<br>cuatro quesos le he traído porque yo lo quiero mucho.<br>Y yo desde el Cuzco vengo para ver a mi Niñito;<br>con amor le he traído un ponchito y un chullito.</p>
+      <p class="parrafo estrofa" data-id="s5_3"><span class="numero-estrofa">— Estrofa 2 —</span>De los pies del Misti vengo a adorar al Rey eterno,<br>he traído unos buñuelos, también rocotos rellenos.<br>Caminando muy de prisa desde Chincha he venido;<br>a Jesús le he traído tejas, uvas y un buen vino.</p>
+    </article>
+    <article class="canto" id="canto-6">
+      <h2 class="titulo-canto">♪ Alegría</h2>
+      <p class="parrafo estrofa" data-id="s6_1"><span class="numero-estrofa">— Estrofa 1 —</span>Sopa le dieron al Niño,<br>no se la quiso tomar,<br>y como estaba tan dulce,<br>se la tomó San José.</p>
+      <p class="parrafo estrofa" data-id="s6_2">Vamos al portal, con su resplandor,<br>que salga la luna llena y el hermoso sol,<br>el que nos alumbra con su resplandor.</p>
+      <p class="parrafo coro" data-id="s6_3"><span class="numero-estrofa">— Coro —</span>Alegría, alegría, alegría,<br>alegría, alegría y placer,<br>esta noche nace el Niño<br>en el portal de Belén.</p>
+      <p class="parrafo estrofa" data-id="s6_4"><span class="numero-estrofa">— Estrofa 2 —</span>Esta noche nace el Niño,<br>yo no tengo que llevarle,<br>le llevo mi corazón,<br>también todo mi cariño.</p>
+    </article>
+    <button class="btn-cancionero" onclick="volverDomingo()">← Volver</button>
   </section>
 
 </main>
@@ -909,12 +1023,57 @@ function irDomingo(n, animate = true) {
   document.querySelectorAll('.tab-domingo').forEach(t => t.classList.remove('activo'));
 
   document.getElementById('domingo-' + n).style.display = 'block';
-  document.querySelector('[data-domingo="' + n + '"]').classList.add('activo');
+  const tab = document.querySelector('[data-domingo="' + n + '"]');
+  if (tab) tab.classList.add('activo'); // el cancionero (5) no tiene pestaña
   domingoActual = n;
   lineaActualId = null;
 
   if (animate) window.scrollTo({ top: 0, behavior: 'smooth' });
   indexarLineas();
+}
+
+// ═══════════════════════════════════════════════════════════
+//  CANCIONERO
+// ═══════════════════════════════════════════════════════════
+let domingoPrevio = 3;
+function abrirCancionero() {
+  domingoPrevio = domingoActual;
+  irDomingo(5);
+  if (esDirector) aplicarCambioLinea(null);
+}
+function volverDomingo() {
+  irDomingo(domingoPrevio);
+  if (esDirector) aplicarCambioLinea(null);
+}
+function irCanto(n) {
+  if (esDirector) aplicarCambioLinea('s' + n + '_1');
+  else document.getElementById('canto-' + n).scrollIntoView({ behavior: 'smooth' });
+}
+
+// ═══════════════════════════════════════════════════════════
+//  PANTALLA SIEMPRE ENCENDIDA
+// ═══════════════════════════════════════════════════════════
+let wakeLock = null;
+async function mantenerPantalla() {
+  if (!('wakeLock' in navigator) || document.visibilityState !== 'visible') return;
+  if (wakeLock && !wakeLock.released) return;
+  try { wakeLock = await navigator.wakeLock.request('screen'); } catch(e) {}
+}
+mantenerPantalla();
+// El navegador libera el bloqueo al minimizar: se vuelve a pedir
+document.addEventListener('visibilitychange', mantenerPantalla);
+document.addEventListener('click', mantenerPantalla);
+document.addEventListener('touchend', mantenerPantalla);
+
+// Respaldo para navegadores sin Wake Lock (se activa con el primer toque)
+if (!('wakeLock' in navigator)) {
+  const sc = document.createElement('script');
+  sc.src = 'https://cdn.jsdelivr.net/npm/nosleep.js@0.12.0/dist/NoSleep.min.js';
+  sc.onload = () => {
+    const noSleep = new NoSleep();
+    document.addEventListener('click', () => noSleep.enable(), { once: true });
+  };
+  document.head.appendChild(sc);
 }
 
 // ═══════════════════════════════════════════════════════════
@@ -938,7 +1097,9 @@ function resaltarLinea(id) {
   lineaActualId = id;
 
   // Scroll suave
-  el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  // Párrafos altos se alinean arriba para no cortar su inicio
+  const bloque = el.offsetHeight > window.innerHeight * 0.55 ? 'start' : 'center';
+  el.scrollIntoView({ behavior: 'smooth', block: bloque });
 }
 
 function lineaSiguiente() {
