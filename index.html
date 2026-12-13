@@ -400,6 +400,7 @@ body.director-visible #main { padding-bottom: 70px; }
   .parrafo { font-size: calc(var(--fuente-texto) * 1.25); }
   .parrafo.coro { font-size: calc(var(--fuente-texto) * 1.15); }
 }
+.interludio { font-style: italic; color: var(--texto-suave); font-size: var(--fuente-texto); }
 </style>
 </head>
 <body data-theme="light">
@@ -857,7 +858,7 @@ body.director-visible #main { padding-bottom: 70px; }
     <div class="domingo-header"><h1 class="domingo-titulo">♫ Cancionero</h1></div>
     <button class="btn-cancionero" onclick="volverDomingo()">← Volver</button>
     <div class="indice-cantos">
-      <button onclick="irCanto(1)">Vamos, Pastores</button>
+      <button onclick="irCanto(1)">Vamos Pastores</button>
       <button onclick="irCanto(2)">La Canción del Tamborilero</button>
       <button onclick="irCanto(3)">Cholito Jesús</button>
       <button onclick="irCanto(4)">La Virgen va Caminando</button>
@@ -865,39 +866,60 @@ body.director-visible #main { padding-bottom: 70px; }
       <button onclick="irCanto(6)">Alegría</button>
     </div>
     <article class="canto" id="canto-1">
-      <h2 class="titulo-canto">♪ Vamos, Pastores</h2>
-      <p class="parrafo coro" data-id="s1_1"><span class="numero-estrofa">— Coro —</span>Vamos, pastores, vamos, vamos a Belén<br>a ver en aquel Niño la gloria del Edén. (2v)<br>La gloria del Edén. (2v)</p>
-      <p class="parrafo estrofa" data-id="s1_2"><span class="numero-estrofa">— Estrofa 1 —</span>¡Oh, qué precioso Niño!, yo me muero por él;<br>su boquita me encanta, sus ojitos también.<br>El padre lo acaricia, la madre mira en él,<br>y los dos, extasiados, contemplan a aquel ser,<br>contemplan a aquel ser, sí...</p>
+      <h2 class="titulo-canto">♪ Vamos Pastores</h2>
+      <p class="parrafo coro" data-id="s1_1"><span class="numero-estrofa">— Coro —</span>Vamos, pastores, vamos<br>Vamos a Belén<br>A ver en ese niño<br>La gloria del Edén<br>A ver en ese niño<br>La gloria del Edén</p>
+      <p class="parrafo estrofa" data-id="s1_2"><span class="numero-estrofa">— Estrofa 1 —</span>Ese precioso niño<br>Yo me muero por Él<br>Sus ojitos me encantan<br>Su boquita también<br>El padre le acaricia<br>La madre mira en Él<br>Y los dos, extasiados<br>Contemplan aquel ser<br>Contemplan aquel ser</p>
+      <p class="parrafo coro" data-id="s1_3"><span class="numero-estrofa">— Coro —</span>Vamos, pastores, vamos<br>Vamos a Belén<br>A ver en ese niño<br>La gloria del Edén<br>A ver en ese niño<br>La gloria del Edén</p>
+      <p class="parrafo estrofa" data-id="s1_4"><span class="numero-estrofa">— Estrofa 2 —</span>Es tan lindo el chiquito<br>Que nunca podrá ser<br>Que su belleza copie<br>El lápiz y el pincel<br>Pues el Eterno Padre<br>Con inmenso poder<br>Hizo que el Hijo fuera<br>Excelso como Él<br>Excelso como Él</p>
+      <p class="parrafo coro" data-id="s1_5"><span class="numero-estrofa">— Coro —</span>Vamos, pastores, vamos<br>Vamos a Belén<br>A ver en ese niño<br>La gloria del Edén<br>A ver en ese niño<br>La gloria del Edén</p>
     </article>
     <article class="canto" id="canto-2">
       <h2 class="titulo-canto">♪ La Canción del Tamborilero</h2>
-      <p class="parrafo estrofa" data-id="s2_1"><span class="numero-estrofa">— Estrofa 1 —</span>El camino que lleva a Belén<br>baja hasta el valle que la nieve cubrió;<br>los pastorcillos quieren ver a su Rey,<br>le traen regalos en su humilde zurrón,<br>al Redentor, al Redentor.<br>¡Ha nacido en un portal de Belén el Niño Dios!</p>
-      <p class="parrafo estrofa" data-id="s2_2"><span class="numero-estrofa">— Estrofa 2 —</span>Yo quisiera poner a tus pies<br>algún presente que te agrade, Señor,<br>mas Tú ya sabes que soy pobre también<br>y no poseo más que un viejo tambor,<br>viejo tambor, viejo tambor.<br>¡En tu honor frente al Portal tocaré con mi tambor!</p>
+      <p class="parrafo estrofa" data-id="s2_1"><span class="numero-estrofa">— Estrofa 1 —</span>El camino que lleva a Belén<br>Baja hasta el valle que la nieve cubrió<br>Los pastorcillos quieren ver a su Rey<br>Le traen regalos en su humilde zurrón<br>Ropo pom pom, ropo pom pom<br>Ha nacido en un portal de Belén<br>El Niño Dios</p>
+      <p class="parrafo estrofa" data-id="s2_2"><span class="numero-estrofa">— Estrofa 2 —</span>Yo quisiera poner a tus pies<br>Algún presente que te agrade, Señor<br>Mas tú ya sabes que soy pobre también<br>Y no poseo más que un viejo tambor<br>Ropo pom pom, ropo pom pom<br>En tu honor frente al portal tocaré<br>Con mi tambor</p>
+      <p class="parrafo estrofa" data-id="s2_3"><span class="numero-estrofa">— Estrofa 3 —</span>El camino que lleva a Belén<br>Yo voy marcando con mi viejo tambor<br>Nada mejor hay que te pueda ofrecer<br>Su ronco acento es un canto de amor<br>Ropo pom pom, ropo pom pom<br>Cuando Dios me vio tocando ante él<br>Me sonrió</p>
     </article>
     <article class="canto" id="canto-3">
       <h2 class="titulo-canto">♪ Cholito Jesús</h2>
-      <p class="parrafo estrofa" data-id="s3_1"><span class="numero-estrofa">— Estrofa 1 —</span>Al Niño Dios le llevamos<br>un ponchito de color,<br>un chullito muy serrano,<br>zapatitos de algodón.</p>
-      <p class="parrafo coro" data-id="s3_2"><span class="numero-estrofa">— Coro —</span>Todos te gritarán: «Cholito,<br>¿de dónde llegaste tú? Cholito».<br>Todos te creerán, Cholito,<br>que naciste en el Perú.</p>
-      <p class="parrafo estrofa" data-id="s3_3"><span class="numero-estrofa">— Estrofa 2 —</span>A la Virgen le llevamos<br>un mantón abrigador,<br>a San José una quena,<br>un charango y un tambor.</p>
+      <p class="parrafo estrofa" data-id="s3_1"><span class="numero-estrofa">— Estrofa 1 —</span>Al niño Dios le llevamos<br>un ponchito de color (bis)<br>un chuyito muy serrano<br>zapatitos de algodón (bis)</p>
+      <p class="parrafo coro" data-id="s3_2"><span class="numero-estrofa">— Coro —</span>Y todos le gritarán:<br>(¡Cholito!)<br>¿De dónde llegaste tú?<br>(¡Cholito!)<br>Y todos le creerán<br>(¡Cholito!)<br>que naciste en el Perú</p>
+      <p class="interludio">(Interludio: Lalalalala...)</p>
+      <p class="parrafo estrofa" data-id="s3_3"><span class="numero-estrofa">— Estrofa 2 —</span>A la Virgen le llevamos<br>un mantón abrigador (bis)<br>A San José una quena<br>un charango y un tambor (bis)</p>
+      <p class="parrafo coro" data-id="s3_4"><span class="numero-estrofa">— Coro —</span>Y todos le gritarán:<br>(¡Cholito!)<br>¿De dónde llegaste tú?<br>(¡Cholito!)<br>Y todos le creerán<br>(¡Cholito!)<br>que naciste en el Perú</p>
+      <p class="interludio">(Interludio: Lalalalala...)</p>
+      <p class="parrafo estrofa" data-id="s3_5"><span class="numero-estrofa">— Estrofa 3 —</span>Los indiecitos pastores<br>trigo y quinua llevarán (bis)<br>José y la Virgen María<br>buena chicha tomarán (bis)</p>
+      <p class="parrafo coro" data-id="s3_6"><span class="numero-estrofa">— Coro —</span>Y todos le gritarán:<br>(¡Cholito!)<br>¿De dónde llegaste tú?<br>(¡Cholito!)<br>Y todos le creerán<br>(¡Cholito!)<br>que naciste en el Perú</p>
     </article>
     <article class="canto" id="canto-4">
       <h2 class="titulo-canto">♪ La Virgen va Caminando</h2>
-      <p class="parrafo estrofa" data-id="s4_1"><span class="numero-estrofa">— Estrofa 1 —</span>La Virgen se está peinando<br>entre cortina y cortina,<br>los cabellos son de oro,<br>el peine de plata fina.</p>
-      <p class="parrafo coro" data-id="s4_2"><span class="numero-estrofa">— Coro —</span>Pero mira como beben los peces en el río.<br>Pero mira como beben por ver a Dios nacido.<br>Beben y beben y vuelven a beber<br>los peces en el río por ver a Dios nacer.</p>
-      <p class="parrafo estrofa" data-id="s4_3"><span class="numero-estrofa">— Estrofa 2 —</span>La Virgen está lavando<br>y se descuelga el lucero,<br>los pajarillos cantando,<br>el romero florecido.</p>
+      <p class="parrafo estrofa" data-id="s4_1"><span class="numero-estrofa">— Estrofa 1 —</span>La Virgen va caminando<br>con su Niño y San José<br>y en la mitad del camino<br>pidió el Niño de beber<br>y en la mitad del camino<br>pidió el Niño de beber</p>
+      <p class="parrafo estrofa" data-id="s4_2"><span class="numero-estrofa">— Estrofa 2 —</span>No pidas agua, mi vida<br>no pidas agua, mi bien<br>que las aguas vienen turbias<br>y no se pueden beber<br>que las aguas vienen turbias<br>y no se pueden beber</p>
+      <p class="parrafo estrofa" data-id="s4_3"><span class="numero-estrofa">— Estrofa 3 —</span>Allá alante hay una huerta<br>que ricas manzanas tié<br>y la guarda un pobre ciego<br>pobre ciego y nada ve<br>y la guarda un pobre ciego<br>pobre ciego y nada ve</p>
+      <p class="parrafo estrofa" data-id="s4_4"><span class="numero-estrofa">— Estrofa 4 —</span>— Ciego, dame una manzana<br>pa mi Niño entretener<br>— Coja, la buena Señora<br>las que hubiera menester<br>Coja, la buena Señora<br>las que hubiera menester</p>
+      <p class="parrafo estrofa" data-id="s4_5"><span class="numero-estrofa">— Estrofa 5 —</span>La Virgen, como era humilde<br>no ha cogido más que tres<br>Una le ha dado a su hijo<br>y otra le dio a San José<br>una le ha dado a su hijo<br>y otra le dio a San José</p>
+      <p class="parrafo estrofa" data-id="s4_6"><span class="numero-estrofa">— Estrofa 6 —</span>Y otra se quedó en su mano<br>para la Virgen oler<br>Come el Niño la manzana<br>y el ciego comenzó a ver<br>come el Niño la manzana<br>y el ciego comenzó a ver</p>
+      <p class="parrafo estrofa" data-id="s4_7"><span class="numero-estrofa">— Estrofa 7 —</span>Ciego, ¿quién te ha dao la vista?<br>¿Quién te ha hecho tanto bien?<br>Me lo ha hecho la Virgen pura<br>con su Niño y San José<br>me lo ha hecho la Virgen pura<br>con su Niño y San José</p>
     </article>
     <article class="canto" id="canto-5">
       <h2 class="titulo-canto">♪ Regalos a Jesús</h2>
-      <p class="parrafo coro" data-id="s5_1"><span class="numero-estrofa">— Coro —</span>Vamos a Belén a adorar al Niño Dios,<br>a llevarle unos regalos, yo le doy mi corazón. (2v)</p>
-      <p class="parrafo estrofa" data-id="s5_2"><span class="numero-estrofa">— Estrofa 1 —</span>A ver al Niño Jesús he venido de Ayacucho;<br>cuatro quesos le he traído porque yo lo quiero mucho.<br>Y yo desde el Cuzco vengo para ver a mi Niñito;<br>con amor le he traído un ponchito y un chullito.</p>
-      <p class="parrafo estrofa" data-id="s5_3"><span class="numero-estrofa">— Estrofa 2 —</span>De los pies del Misti vengo a adorar al Rey eterno,<br>he traído unos buñuelos, también rocotos rellenos.<br>Caminando muy de prisa desde Chincha he venido;<br>a Jesús le he traído tejas, uvas y un buen vino.</p>
+      <p class="parrafo coro" data-id="s5_1"><span class="numero-estrofa">— Coro —</span>Vamos a Belén a adorar al Niño Dios<br>a llevarle unos regalos<br>Yo le doy mi corazón (bis)</p>
+      <p class="parrafo estrofa" data-id="s5_2"><span class="numero-estrofa">— Estrofa 1 —</span>A ver al Niño Jesús<br>he venido de Ayacucho<br>pan y queso le he traído<br>porque yo lo quiero mucho<br>Y yo desde Cuzco vengo<br>para ver a mi niñito<br>con amor le he traído<br>un ponchito y un chullito</p>
+      <p class="parrafo coro" data-id="s5_3"><span class="numero-estrofa">— Coro —</span>Vamos a Belén a adorar al Niño Dios<br>a llevarle unos regalos<br>Yo le doy mi corazón (bis)</p>
+      <p class="parrafo estrofa" data-id="s5_4"><span class="numero-estrofa">— Estrofa 2 —</span>Desde el pie del Misti vengo<br>a adorar al Rey eterno<br>Le he traído unos buñuelos<br>también rocotos rellenos<br>Caminando muy deprisa<br>desde Chincha he venido<br>A Jesús le he traído<br>tejas uvas y un buen vino</p>
+      <p class="parrafo coro" data-id="s5_5"><span class="numero-estrofa">— Coro —</span>Vamos a Belén a adorar al Niño Dios<br>a llevarle unos regalos<br>Yo le doy mi corazón (bis)</p>
+      <p class="parrafo estrofa" data-id="s5_6"><span class="numero-estrofa">— Estrofa 3 —</span>Desde Lima he traído<br>mazamorra para el Niño<br>Pa María y pa José<br>miel turrón y camotillo<br>Los chalacos tempranito<br>salimos en bote al mar<br>Pesca y pesca con la red<br>pa ofrecerle a Emmanuel</p>
+      <p class="parrafo coro" data-id="s5_7"><span class="numero-estrofa">— Coro —</span>Vamos a Belén a adorar al Niño Dios<br>a llevarle unos regalos<br>Yo le doy mi corazón (bis)</p>
     </article>
     <article class="canto" id="canto-6">
       <h2 class="titulo-canto">♪ Alegría</h2>
-      <p class="parrafo estrofa" data-id="s6_1"><span class="numero-estrofa">— Estrofa 1 —</span>Sopa le dieron al Niño,<br>no se la quiso tomar,<br>y como estaba tan dulce,<br>se la tomó San José.</p>
-      <p class="parrafo estrofa" data-id="s6_2">Vamos al portal, con su resplandor,<br>que salga la luna llena y el hermoso sol,<br>el que nos alumbra con su resplandor.</p>
-      <p class="parrafo coro" data-id="s6_3"><span class="numero-estrofa">— Coro —</span>Alegría, alegría, alegría,<br>alegría, alegría y placer,<br>esta noche nace el Niño<br>en el portal de Belén.</p>
-      <p class="parrafo estrofa" data-id="s6_4"><span class="numero-estrofa">— Estrofa 2 —</span>Esta noche nace el Niño,<br>yo no tengo que llevarle,<br>le llevo mi corazón,<br>también todo mi cariño.</p>
+      <p class="parrafo estrofa" data-id="s6_1"><span class="numero-estrofa">— Estrofa 1 —</span>La Virgen lleva una rosa<br>En su divina pechera<br>Que se la dio San José<br>Antes que el niño naciera</p>
+      <p class="parrafo coro" data-id="s6_2"><span class="numero-estrofa">— Coro —</span>Alegría, alegría, alegría<br>Alegría, alegría y placer<br>Que esta noche nace el niño<br>En el Portal de Belén</p>
+      <p class="parrafo estrofa" data-id="s6_3"><span class="numero-estrofa">— Estrofa 2 —</span>En un portalito oscuro<br>Llenito de telarañas<br>Tuvo la Virgen María<br>Al Niño de sus entrañas</p>
+      <p class="parrafo coro" data-id="s6_4"><span class="numero-estrofa">— Coro —</span>Alegría, alegría, alegría<br>Alegría, alegría y placer<br>Que esta noche nace el niño<br>En el Portal de Belén</p>
+      <p class="parrafo estrofa" data-id="s6_5"><span class="numero-estrofa">— Estrofa 3 —</span>Sopas le hicieron al niño<br>No se las quiso comer<br>Y como estaban tan dulces<br>Se las comió San José</p>
+      <p class="parrafo coro" data-id="s6_6"><span class="numero-estrofa">— Coro —</span>Alegría, alegría, alegría<br>Alegría, alegría y placer<br>Que esta noche nace el niño<br>En el Portal de Belén</p>
+      <p class="parrafo estrofa" data-id="s6_7"><span class="numero-estrofa">— Estrofa 4 —</span>Todos le llevan al niño<br>Yo no tengo qué llevarle<br>Le daré mi corazón<br>Que le sirva de pañales</p>
+      <p class="parrafo coro" data-id="s6_8"><span class="numero-estrofa">— Coro —</span>Alegría, alegría, alegría<br>Alegría, alegría y placer<br>Que esta noche nace el niño<br>En el Portal de Belén</p>
     </article>
     <button class="btn-cancionero" onclick="volverDomingo()">← Volver</button>
   </section>
